@@ -36,7 +36,7 @@ def main():
     total_compra = 0.0
     continuar = True
 
-    print("¡Bienvenido al Supermercado Python!")
+    print("¡Bienvenido al Supermercado VEA!")
 
 
     while continuar:
